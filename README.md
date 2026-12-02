@@ -52,6 +52,22 @@ Saldırılar otomatiktir; karakterin etrafında dönen küreler temas ettiği d�
 ## Klasör Yapısı
 
 ```
+Assets/
+├── Scenes/                 # StartScreen, CharacterScreen, MainScene
+├── Script/
+│   ├── Player/             # Hareket, seviye, istatistikler, kamera takibi
+│   ├── Enemy/              # Düşman, hareket, doğma noktaları, rastgele direnç
+│   ├── Elemental/          # Fire/Nature/Water hasarı, karakter etrafında dönen küreler
+│   ├── Round/              # Tur yönetimi ve tur sonu istatistik hesabı
+│   ├── SkillScreen/        # Seviye atlayınca yetenek geliştirme
+│   ├── Stat/               # Ana ve element istatistikleri
+│   ├── Items/              # Düşen eşyalar (can yenileyen et)
+│   ├── Singleton/          # GameManager
+│   └── ...                 # Menüler, GameOver, arayüzler, yardımcılar
+├── Prefabs/, Animations/, Sounds/, Fonts/, Backgrounds/
+└── Assets/                 # Hazır sprite ve UI paketleri
+Packages/                   # Unity paket listesi (manifest.json)
+ProjectSettings/            # Unity proje ayarları
 docs/
 ├── poster/
 │   ├── poster.pdf          # Bitirme posteri
@@ -69,11 +85,10 @@ Derlenmiş oyun repoda tutulmaz, [Releases](https://github.com/fiiratturan/Bitir
 
 ## Projeyi Unity'de Açma
 
-Unity kaynak projesi (`Assets/`, `Packages/`, `ProjectSettings/`) eklendiğinde:
-
 1. Unity Hub ile **Unity 2022.3.5f1** sürümünü kurun.
-2. Unity Hub'da **Add project from disk** ile repo klasörünü seçin.
-3. Ana sahneyi açıp **Play** ile çalıştırın; **File > Build Settings** ile Windows build'i alın.
+2. Unity Hub'da **Add project from disk** ile repo klasörünü seçin. İlk açılışta `Library/` klasörü yeniden oluşturulacağı için yükleme birkaç dakika sürebilir.
+3. `Assets/Scenes/StartScreen.unity` sahnesini açıp **Play** ile çalıştırın. Sahne sırası: StartScreen → CharacterScreen → MainScene.
+4. Windows build'i için **File > Build Settings > Build** kullanın.
 
 ## Geliştirici
 
