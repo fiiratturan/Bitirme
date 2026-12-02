@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2d84eb0872957d543be4cccb8de01348
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - stats: {instanceID: 0}
+  - animator: {instanceID: 0}
+  - fireEvolveAnimation: {fileID: 1110385005641315575, guid: 604736ccad70f2b4a90104687e1169e7,
+      type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

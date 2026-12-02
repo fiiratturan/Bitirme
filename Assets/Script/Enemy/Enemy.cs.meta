@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 28ce71edf443aae49ace30e97e4c32ca
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - playerStats: {fileID: 11400000, guid: 44d5d1d674bb49541a761c942e32af40, type: 2}
+  - enemyStats: {fileID: 11400000, guid: 37f2baecb11c3e347b6ff7acaa1c5b09, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
